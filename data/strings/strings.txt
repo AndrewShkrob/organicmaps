@@ -20725,7 +20725,7 @@ zh-Hant = 英哩每小時
 
 [hour]
 comment = Short label for hours (time unit), placed after a number
-tags = android-app,android-wear,apple-maps,qt
+tags = android-app,android-sdk,android-wear,apple-maps,qt
 en = h
 af = h
 ar = س
@@ -20782,7 +20782,7 @@ zh-Hant = 小時
 
 [minute]
 comment = Short label for minutes (time unit), placed after a number
-tags = android-app,android-libs-car,android-wear,apple-maps,qt
+tags = android-app,android-libs-car,android-sdk,android-wear,apple-maps,qt
 en = min
 af = min
 ar = د
@@ -20839,7 +20839,7 @@ zh-Hant = 分鐘
 
 [day]
 comment = Short label for days (time unit), placed after a number
-tags = android-app,apple-maps,qt
+tags = android-sdk,apple-maps,qt
 en = d
 af = d
 ar = يوم
@@ -20897,7 +20897,7 @@ zh-Hant = 天
 
 [second]
 comment = Short label for seconds (time unit), placed after a number
-tags = android-app,apple-maps,qt
+tags = android-sdk,apple-maps,qt
 en = s
 af = s
 ar = ث
