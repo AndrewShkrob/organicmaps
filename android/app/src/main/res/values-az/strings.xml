@@ -482,10 +482,6 @@
     <string name="hour">s</string>
     <!-- Short label for minutes (time unit), placed after a number -->
     <string name="minute">dəq</string>
-    <!-- Short label for days (time unit), placed after a number -->
-    <string name="day">gün</string>
-    <!-- Short label for seconds (time unit), placed after a number -->
-    <string name="second">san</string>
     <string name="placepage_more_button">Daha çox</string>
     <!-- Toolbar title of the Edit Bookmark screen. -->
     <string name="placepage_edit_bookmark_button">Əlfəcini redaktə et</string>

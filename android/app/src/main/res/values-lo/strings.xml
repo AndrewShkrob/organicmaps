@@ -436,10 +436,6 @@
     <string name="hour">ຊມ</string>
     <!-- Short label for minutes (time unit), placed after a number -->
     <string name="minute">ນາທີ</string>
-    <!-- Short label for days (time unit), placed after a number -->
-    <string name="day">ມື້</string>
-    <!-- Short label for seconds (time unit), placed after a number -->
-    <string name="second">ວິ</string>
     <string name="placepage_more_button">ເພີ່ມເຕີມ</string>
     <!-- Toolbar title of the Edit Bookmark screen. -->
     <string name="placepage_edit_bookmark_button">ແກ້ໄຂບຸກມາກ</string>

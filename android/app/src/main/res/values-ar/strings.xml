@@ -482,10 +482,6 @@
     <string name="hour">س</string>
     <!-- Short label for minutes (time unit), placed after a number -->
     <string name="minute">د</string>
-    <!-- Short label for days (time unit), placed after a number -->
-    <string name="day">يوم</string>
-    <!-- Short label for seconds (time unit), placed after a number -->
-    <string name="second">ث</string>
     <string name="placepage_more_button">المزيد</string>
     <!-- Toolbar title of the Edit Bookmark screen. -->
     <string name="placepage_edit_bookmark_button">تحرير العلامة المرجعية</string>

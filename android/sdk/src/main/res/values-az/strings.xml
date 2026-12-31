@@ -16,6 +16,14 @@
     <string name="kilometers_per_hour">km/saat</string>
     <!-- Short label for miles per hour (1 mile = 1609.344 m), placed after a number; e.g. mph or mi/h -->
     <string name="miles_per_hour">mil/saat</string>
+    <!-- Short label for hours (time unit), placed after a number -->
+    <string name="hour">s</string>
+    <!-- Short label for minutes (time unit), placed after a number -->
+    <string name="minute">dəq</string>
+    <!-- Short label for days (time unit), placed after a number -->
+    <string name="day">gün</string>
+    <!-- Short label for seconds (time unit), placed after a number -->
+    <string name="second">san</string>
 
     <!-- SECTION: Uncategorized -->
     <!-- Settings/Downloader - size string, only strings different from English should be translated -->
